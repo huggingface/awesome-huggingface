@@ -62,6 +62,7 @@ This is a list of some wonderful open-source projects & applications integrated 
 * [torchdistill](https://github.com/yoshitomo-matsubara/torchdistill) - PyTorch-based modular, configuration-driven framework for knowledge distillation.
 * [TextBrewer](https://github.com/airaria/TextBrewer) (from HFL) - State-of-the-art distillation methods to compress language models.
 * [BERT-of-Theseus](https://github.com/JetRunner/BERT-of-Theseus) (from Microsoft) - Compressing BERT by progressively replacing the components of the original BERT.
+* [Speedformers](http://github.com/philips-labs/speedformers) (from Philips) - ~20x faster batch inference of any text model from HuggingFace
 
 ## 🏹️ Adversarial Attack
 *Conducting adversarial attack to test model robustness.*
