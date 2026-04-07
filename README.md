@@ -132,3 +132,8 @@ This is a list of some wonderful open-source projects & applications integrated 
 *The infrastructure enabling the magic to happen.*
 * [Qualcomm](https://www.qualcomm.com/news/onq/2020/12/02/exploring-ai-capabilities-qualcomm-snapdragon-888-mobile-platform) - Collaboration on enabling Transformers in Snapdragon.
 * [Intel](https://github.com/huggingface/tune) - Collaboration with Intel for configuration options.
+
+## 🛒 AI Marketplaces
+*Platforms for discovering, sharing, and distributing AI skills and personas.*
+* [RemoteOpenClaw](https://remoteopenclaw.com) - Open marketplace for AI skills and personas built on OpenClaw.
+
