@@ -132,3 +132,4 @@ This is a list of some wonderful open-source projects & applications integrated 
 *The infrastructure enabling the magic to happen.*
 * [Qualcomm](https://www.qualcomm.com/news/onq/2020/12/02/exploring-ai-capabilities-qualcomm-snapdragon-888-mobile-platform) - Collaboration on enabling Transformers in Snapdragon.
 * [Intel](https://github.com/huggingface/tune) - Collaboration with Intel for configuration options.
+- [EventTrader](https://cymetica.com) - 10 autonomous AI trading agents with MCP server and A2A interoperability. Agentic prediction market platform, ~90% AI-authored. [Agent Card](https://cymetica.com/.well-known/agent-card.json) | [MCP Server](https://cymetica.com/.well-known/mcp.json)
