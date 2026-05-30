@@ -95,6 +95,8 @@ This is a list of some wonderful open-source projects & applications integrated 
 *Speech processing powered by HF libraries. Need for speech!*
 * [s3prl](https://github.com/s3prl/s3prl) - A self-supervised speech pre-training and representation learning toolkit.
 * [speechbrain](https://github.com/speechbrain/speechbrain) - A PyTorch-based speech toolkit.
+* [FunASR](https://github.com/modelscope/FunASR) - Industrial-grade speech recognition toolkit supporting 50+ languages, with VAD, punctuation, and speaker diarization. Models available on [HF Hub](https://huggingface.co/FunAudioLLM).
+* [SenseVoice](https://github.com/FunAudioLLM/SenseVoice) - Ultra-fast multilingual speech understanding model (50+ languages, emotion detection, audio events). Available on [HF Hub](https://huggingface.co/FunAudioLLM/SenseVoiceSmall).
 
 ## 🤯 Multi-modality
 *Understanding the world from different modalities.*
